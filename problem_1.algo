@@ -1,0 +1,32 @@
+ALGORITHM algorithm_name
+VAR
+    set1, set2 : ARRAY_OF INTEGER
+    i,j , sum , n , m : INTEGER 
+BEGIN
+    sum:= 0 ;
+    REPEAT
+        write ("enter the size of the first aray")
+        Read (n)
+        write ("enter the size of the second aray")
+        Read (nm)
+    UNTIL (n>0 AND m>0)
+
+    FOR i FROM 0 TO -n STEP step  DO
+        write("enter the element")
+        Read (set1[i])
+    END_FOR
+    FOR j FROM 0 TO -m STEP step  DO
+        write("enter the element")
+        Read (set2[j])
+
+        FOR i FROM 0 TO n-1 STEP step  DO
+            IF (set1[i] NOT IN set1) THEN
+                sum:= sum+ set1[i]
+            END_IF
+        END_FOR
+         FOR j FROM 0 TO m-1 STEP step  DO
+            IF (set2[j] NOT IN set2) THEN
+                sum:= sum+ set2[j]
+            END_IF
+        END_FOR
+    END
